@@ -9,6 +9,7 @@ Código fica em `src/`, anotações pessoais em `notes/`, LeetCode em `leetcode/
 | [weeks/week-NN.md](weeks/) | Plano detalhado da semana, dia a dia, com checkboxes | Criado no domingo a partir do ROADMAP · marcado durante a semana |
 | [learner/PROFILE.md](learner/PROFILE.md) | Quem é o Breno, o que já sabe, como ensinar | Quando algo muda no contexto (estágio, faculdade, projetos) |
 | [learner/PROGRESS.md](learner/PROGRESS.md) | Estado atual: semana, carga, projeto ativo, etapas, lacunas abertas | No fim de cada sessão e de cada etapa |
+| [learner/NEXT-PROJECTS.md](learner/NEXT-PROJECTS.md) | Ideias dos próximos projetos, na ordem, só por cima (o plano fica no repo de cada um) | Quando uma ideia for decidida ou um projeto começar |
 | [learner/DIAGNOSTIC.md](learner/DIAGNOSTIC.md) | Perguntas do diagnóstico (4.1a, 4.2a…) e nota por área | No fim do intensivo (fev/2027) e no fim (mai/2028); marcar quando conseguir explicar sem consultar |
 | [PARKING-LOT.md](PARKING-LOT.md) | Assuntos novos que apareceram fora de hora (regra 5, FOMO) | Sempre que surgir um; revisar no fim de cada matéria |
 | [books/](books/README.md) | Livros de referência (PDF/EPUB só localmente) e índice com as semanas em que cada um entra | Ao baixar um livro · marcar ✅ no índice |

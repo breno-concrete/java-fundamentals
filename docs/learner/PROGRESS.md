@@ -5,6 +5,7 @@
 - **Carga (decidida pelo Breno em 22/nov):** **4h por dia, todos os dias, de 23/nov/2026 a 27/fev/2027**: aprender, praticar, algoritmos, projeto ou carreira (1h cada). O plano do dia cobre as 4h. Depois volta a 1h de estudo + 1h de projeto, de domingo a sexta. Substitui a opção B de 21/nov.
 - **Marcos:** Java 26/dez · banco 16/jan · Spring 30/jan · AWS 13/fev · IA 27/fev. Sem prova como trava.
 - **Projeto ativo (decidido em 22/nov):** Probation, até o teste de 06/dez, no repo `../probation`. Os outros projetos pessoais ficam congelados.
+- **Próximos projetos (decidido em 04/dez), um ativo por vez:** depois do Probation, **git law** (o "git blame" das leis brasileiras: cada versão de uma lei vira um commit, com a data de vigência). Depois, um **projeto em C** com o mínimo de IA no código. A ideia por cima está em `docs/learner/NEXT-PROJECTS.md`. O cronograma de cada um vai ser montado no repo do projeto.
 - **Atraso:** zerado para o início em 23/nov. As linhas abaixo com semanas e datas antigas são histórico.
 - **Google Calendar (10/nov):** os eventos "Season · Sem N" (semanas de dom a sáb) andaram 1 semana para frente: Sem 2 em 08–14/nov, Sem 3 *Generics* a partir de 15/nov, Sem 6 (prova de fase) em 06–12/dez, Sem 52 em 24–30/out/2027. Sem 1 estendida até 07/nov. Breno estuda nos feriados, então as semanas de festas também andaram (Sem 9 virou "New Year week", Sem 10 "Catch-up week"; o aviso do Carnaval passou para a Sem 15 e o lançamento do penssay da Sem 46 para 18/set).
 - **Última atualização:** 2026-11-24
