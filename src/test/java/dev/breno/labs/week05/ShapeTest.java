@@ -23,15 +23,23 @@ public class ShapeTest {
     @Test
     void totalAreaSumsMixedShapes() {
         AreaCalculator areas = new AreaCalculator();
-        double total = areas.totalArea(List.of(new Rectangle(4, 3), new Circle(2), new Rectangle(4, 4)));
+        double total = areas.totalArea(List.of(new Rectangle(4, 3), new Circle(2), new Rectangle(4, 4), new Square(6)));
 
-        assertEquals(Math.PI * 4 + 12 + 16, total, 0.0001);
+        assertEquals(Math.PI * 4 + 12 + 16 + 36, total, 0.0001);
     }
 
     @Test
     void squareShapeIsSideTimesSide() {
         Shape shape = new Square(4);
-        assertEquals(16, shape.getArea());
+        assertEquals(16, shape.getArea(), 0.0001);
+    }
+
+    @Test
+    void overloadIsChosenByVariableType() {
+        Shape s = new Circle(4);
+        ShapeDescriber describer = new ShapeDescriber();
+        assertEquals("shape",  describer.describe(s));
+        assertEquals(Math.PI * 16, s.getArea(), 0.0001);
     }
 
 }

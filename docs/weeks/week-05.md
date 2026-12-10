@@ -7,7 +7,7 @@ Volta em ter 08/dez depois de uma pausa (26/nov a 07/dez sem estudo). O cronogra
 ## Metas da semana
 
 - [ ] Explicar, com um teste, por que a chamada vai para o método do objeto e não da variável
-- [ ] Composição no lugar de herança num caso que quebra
+- [x] Composição no lugar de herança num caso que quebra (09/dez: pilha herdada furada por `addFirst`, pilha por composição fechada)
 - [ ] Enum com comportamento e exceções testadas
 - [ ] #3, #209, #424 e #567 registrados no `TRACKER.md`
 
@@ -35,19 +35,21 @@ Sem estudo (pausa).
 
 ### qua 09/dez
 
-- [ ] Aprender + praticar (2h): Composição ou herança
-- [ ] Algoritmos (1h): #209
-- [ ] Projeto ou carreira (1h)
+- [x] Aprender + praticar (2h): Composição ou herança. Item 18 (`InstrumentedHashSet` e o conserto por composição); aquecimento de 08/dez feito; `ArrayListStack` (herança, com o furo testado) e `BoundedStack` (composição), 2/2 cada. O limite da pilha foi para sexta.
+- [ ] Algoritmos (1h): #209. Não houve; vai para quinta.
+- [ ] Projeto ou carreira (1h): não houve.
 
 ### qui 10/dez
 
-- [ ] Aprender + praticar (2h): Enums com comportamento
-- [ ] Algoritmos (1h): #424
+Dia calmo, decidido pelo Breno em 09/dez: faz o que sobrou de quarta. Enums e o #424 só se ele quiser; senão entram na lista de 26/dez.
+
+- [ ] Algoritmos (1h): o que sobrou de 09/dez (tempo e espaço do #3, padrão da menor janela, #209)
 - [ ] Projeto ou carreira (1h)
+- [ ] Opcional: Enums com comportamento (2h) e #424 (1h)
 
 ### sex 11/dez
 
-- [ ] Aprender + praticar (2h): Exceções: checked e unchecked
+- [ ] Aprender + praticar (2h): Exceções: checked e unchecked. Entra o limite do `BoundedStack` de 09/dez (`push` na pilha cheia lança; teste)
 - [ ] Algoritmos (1h): #567
 - [ ] Projeto ou carreira (1h)
 
