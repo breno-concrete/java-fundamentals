@@ -32,4 +32,6 @@ class LongestSubstringWithoutRepeatingCharactersTest {
         assertEquals(0,longer.lengthOfLongestSubstring(s));
     }
 
+
+
 }

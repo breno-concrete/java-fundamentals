@@ -105,6 +105,29 @@ Algoritmos: sliding window
 | sex 11/dez | Exceções: checked e unchecked | #567 |
 | sáb 12/dez | Construir: um domínio pequeno com interfaces e enums | misto com tempo e revisões |
 
+### Recuperação · 14/dez a 29/dez/26 · Java de verdade
+
+Decidido pelo Breno em 14/dez (férias, 4h por dia): fazer o que ficou para trás de 25/nov a 13/dez antes de seguir a linha. A partir de qua 30/dez volta a tabela da semana 6 em `Optional` (ter 15/dez abaixo), e as datas daqui para frente andam ~15 dias. As datas novas das etapas 2 a 5, e o que fazer com o fim do intensivo em 27/fev, se decidem no fechamento da etapa Java (house rule 5).
+
+| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+|---|---|---|
+| seg 14/dez | Exceções checked e unchecked; testar caminhos de falha | #209 |
+| ter 15/dez | Generics: classes, `DynamicArray<T>` | #121 |
+| qua 16/dez | Generics: métodos e tipos limitados | #424 |
+| qui 17/dez | Wildcards: `? extends` e `? super` (PECS) | #125 |
+| sex 18/dez | Type erasure e seus limites | #167 |
+| sáb 19/dez | Construir: `InMemoryRepository<T, ID>` | misto com tempo e revisões |
+| dom 20/dez | Imutabilidade e cópia defensiva | #11 |
+| seg 21/dez | Praticar: um `copy` que só compila com o wildcard certo; cópia defensiva | revisões |
+| ter 22/dez | Records, construtor compacto e value objects (`Person` como record, com uma `List` dentro) | #15 |
+| qua 23/dez | Encapsulamento e interfaces; programar para a interface | #347 |
+| qui 24/dez | *Feriado: revisão leve, o que der* | opcional |
+| sex 25/dez | *Feriado: revisão leve, o que der* | opcional |
+| sáb 26/dez | Construir: `TimeWindow` imutável que se valida | misto com tempo e revisões |
+| dom 27/dez | Enums com comportamento | #238 |
+| seg 28/dez | Praticar: um domínio pequeno com interfaces e enums | revisões |
+| ter 29/dez | Desenhar exceções de domínio | #20 |
+
 ### Semana 6 · 13/dez a 19/dez/26 · Java de verdade
 
 Algoritmos: stack

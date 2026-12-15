@@ -1,0 +1,61 @@
+# Week 6: recuperação do atraso (generics, exceções, imutabilidade)
+
+13 a 19/dez/2026 · Etapa 1, Java de verdade · Algoritmos: fim do sliding window, two pointers
+
+**Decidido pelo Breno em 14/dez (férias, 4h por dia):** fazer o atraso de 25/nov a 13/dez antes de seguir a linha do roadmap. A recuperação vai de 14 a 29/dez; a linha da semana 6 do roadmap (`Optional`) recomeça em qua 30/dez, e tudo dali para frente anda ~15 dias. As datas exatas das etapas seguintes se decidem no fechamento da etapa Java. Cortados da lista: #283 e #567 (entram só se sobrar tempo num misto de sábado); #128 vai para um misto.
+
+## Metas da semana
+
+- [ ] `push` na pilha cheia lança, com teste, e saber dizer por que é unchecked
+- [ ] `DynamicArray<T>` genérico com crescimento, sem cast no código de quem usa
+- [ ] Um método genérico com tipo limitado (`<T extends Comparable<T>>`) e um `copy` com wildcard
+- [ ] `InMemoryRepository<T, ID>` construído no sábado
+- [ ] #209, #121, #424, #125 e #167 registrados no `TRACKER.md`
+
+## Dia a dia
+
+### dom 13/dez
+
+Não houve.
+
+### seg 14/dez
+
+Segunda: o conceito de exceções entra como pré-requisito curto da prática "testar caminhos de falha" (linha de hoje no roadmap).
+
+- [ ] Aprender + praticar (2h): Exceções checked e unchecked (Item 70); testar caminhos de falha no `BoundedStack` (pilha cheia, capacidade inválida, pilha vazia)
+- [ ] Algoritmos (1h): tempo e espaço do #3, padrão da menor janela, #209
+- [ ] Projeto (1h)
+
+### ter 15/dez
+
+- [ ] Aprender + praticar (2h): Generics: classes, `DynamicArray<T>` com crescimento num caminho só
+- [ ] Algoritmos (1h): #121
+- [ ] Projeto (1h)
+
+### qua 16/dez
+
+- [ ] Aprender + praticar (2h): Generics: métodos e tipos limitados
+- [ ] Algoritmos (1h): #424
+- [ ] Projeto (1h)
+
+### qui 17/dez
+
+- [ ] Aprender + praticar (2h): Wildcards: `? extends` e `? super` (PECS)
+- [ ] Algoritmos (1h): #125 (two pointers)
+- [ ] Projeto (1h)
+
+### sex 18/dez
+
+- [ ] Aprender + praticar (2h): Type erasure e seus limites
+- [ ] Algoritmos (1h): #167
+- [ ] Projeto (1h)
+
+### sáb 19/dez
+
+- [ ] Aprender + praticar (2h): Construir: `InMemoryRepository<T, ID>`
+- [ ] Algoritmos (1h): misto com tempo e revisões (#3 D+10, #209 D+3, #128 se der)
+- [ ] Carreira (1h)
+
+## Próxima semana (recuperação, parte 2)
+
+Imutabilidade e cópia defensiva, records e value objects, encapsulamento e interfaces, `TimeWindow` imutável. Depois, até ter 29/dez: enums com comportamento e exceções de domínio. Algoritmos: #11, #15, #347, #238, #20.

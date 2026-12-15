@@ -41,7 +41,7 @@ Sem estudo (pausa).
 
 ### qui 10/dez
 
-Dia calmo, decidido pelo Breno em 09/dez: faz o que sobrou de quarta. Enums e o #424 só se ele quiser; senão entram na lista de 26/dez.
+Não houve (semana pesada de trabalho). O #209 foi para sexta; enums entram no domínio de sábado; o #424 vai para a lista de 26/dez.
 
 - [ ] Algoritmos (1h): o que sobrou de 09/dez (tempo e espaço do #3, padrão da menor janela, #209)
 - [ ] Projeto ou carreira (1h)
@@ -50,7 +50,7 @@ Dia calmo, decidido pelo Breno em 09/dez: faz o que sobrou de quarta. Enums e o 
 ### sex 11/dez
 
 - [ ] Aprender + praticar (2h): Exceções: checked e unchecked. Entra o limite do `BoundedStack` de 09/dez (`push` na pilha cheia lança; teste)
-- [ ] Algoritmos (1h): #567
+- [ ] Algoritmos (1h): #209, onde ele parou (o #567 vai para a lista de 26/dez)
 - [ ] Projeto ou carreira (1h)
 
 ### sáb 12/dez
