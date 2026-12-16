@@ -60,4 +60,5 @@ Assuntos sem baralho que sirva (ex.: memória da JVM e GC, exceções, sistemas 
 
 ```
 JAVA::JVM          (2026-11-06: stack vs heap; depois GC e afins)
+JAVA::Exceções     (2026-12-15: checked, unchecked, throw/throws)
 ```

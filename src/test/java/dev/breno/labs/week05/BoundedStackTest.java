@@ -6,13 +6,15 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class BoundedStackTest {
 
-    BoundedStack stack = new BoundedStack();
+
+    String a = "a";
+    String b = "b";
+    String c = "c";
 
     @Test
     void pushWorks() {
-        String a = "a";
-        String b = "b";
-        String c = "c";
+        BoundedStack stack = new BoundedStack(3);
+
 
         stack.push(a);
         stack.push(b);
@@ -24,6 +26,30 @@ class BoundedStackTest {
 
     }
 
+    @Test
+    void pushOnFullStackThrows() {
+        BoundedStack stack = new BoundedStack(3);
+        stack.push(a);
+        stack.push(b);
+        stack.push(c);
+
+        IllegalStateException e = assertThrows(IllegalStateException.class, () -> stack.push("d"));
+        assertEquals("stack is full.", e.getMessage());
+
+    }
+
+    @Test
+    void invalidCapacityThrows() {
+        assertThrows(IllegalArgumentException.class, () -> new BoundedStack(0));
+        assertThrows(IllegalArgumentException.class, () -> new BoundedStack(-4));
+    }
+
+    @Test
+    void popAndPeekOnEmptyStack() {
+        BoundedStack stack = new BoundedStack(3);
+        assertThrows(IllegalStateException.class, stack::pop);
+        assertThrows(IllegalStateException.class, stack::peek);
+    }
 
 
 }

@@ -6,10 +6,10 @@
 
 ## Metas da semana
 
-- [ ] `push` na pilha cheia lança, com teste, e saber dizer por que é unchecked
+- [x] `push` na pilha cheia lança, com teste, e saber dizer por que é unchecked (15/dez)
 - [ ] `DynamicArray<T>` genérico com crescimento, sem cast no código de quem usa
 - [ ] Um método genérico com tipo limitado (`<T extends Comparable<T>>`) e um `copy` com wildcard
-- [ ] `InMemoryRepository<T, ID>` construído no sábado
+- [ ] `InMemoryRepository<T, ID>` (passou para a prática de seg 21/dez)
 - [ ] #209, #121, #424, #125 e #167 registrados no `TRACKER.md`
 
 ## Dia a dia
@@ -20,42 +20,40 @@ Não houve.
 
 ### seg 14/dez
 
-Segunda: o conceito de exceções entra como pré-requisito curto da prática "testar caminhos de falha" (linha de hoje no roadmap).
+Começou às 17:30 e parou no relembrar. Terminou em ter 15/dez de manhã.
 
-- [ ] Aprender + praticar (2h): Exceções checked e unchecked (Item 70); testar caminhos de falha no `BoundedStack` (pilha cheia, capacidade inválida, pilha vazia)
-- [ ] Algoritmos (1h): tempo e espaço do #3, padrão da menor janela, #209
+- [x] Aprender + praticar (2h): Exceções checked e unchecked (Item 70); testar caminhos de falha no `BoundedStack` (pilha cheia, capacidade inválida, pilha vazia). 4/4 verdes, mais o experimento com uma checked (revertido)
+- [x] Algoritmos (1h): tempo e espaço do #3, padrão da menor janela, #209 (sozinho; bug do caso sem resposta apontado na revisão)
 - [ ] Projeto (1h)
 
 ### ter 15/dez
+
+Usado para terminar o dia 14 (05:45–08:05). A recuperação anda um dia até sábado; o sábado vira o dia de erasure (house rule 4: corta o "Construir", nunca o conceito), e o `InMemoryRepository<T, ID>` vira a prática de seg 21/dez.
+
+### qua 16/dez
 
 - [ ] Aprender + praticar (2h): Generics: classes, `DynamicArray<T>` com crescimento num caminho só
 - [ ] Algoritmos (1h): #121
 - [ ] Projeto (1h)
 
-### qua 16/dez
+### qui 17/dez
 
 - [ ] Aprender + praticar (2h): Generics: métodos e tipos limitados
 - [ ] Algoritmos (1h): #424
 - [ ] Projeto (1h)
 
-### qui 17/dez
-
-- [ ] Aprender + praticar (2h): Wildcards: `? extends` e `? super` (PECS)
-- [ ] Algoritmos (1h): #125 (two pointers)
-- [ ] Projeto (1h)
-
 ### sex 18/dez
 
-- [ ] Aprender + praticar (2h): Type erasure e seus limites
-- [ ] Algoritmos (1h): #167
+- [ ] Aprender + praticar (2h): Wildcards: `? extends` e `? super` (PECS)
+- [ ] Algoritmos (1h): #125 (two pointers); D+3 do #209
 - [ ] Projeto (1h)
 
 ### sáb 19/dez
 
-- [ ] Aprender + praticar (2h): Construir: `InMemoryRepository<T, ID>`
-- [ ] Algoritmos (1h): misto com tempo e revisões (#3 D+10, #209 D+3, #128 se der)
+- [ ] Aprender + praticar (2h): Type erasure e seus limites
+- [ ] Algoritmos (1h): #167 e revisões (#3 D+10)
 - [ ] Carreira (1h)
 
 ## Próxima semana (recuperação, parte 2)
 
-Imutabilidade e cópia defensiva, records e value objects, encapsulamento e interfaces, `TimeWindow` imutável. Depois, até ter 29/dez: enums com comportamento e exceções de domínio. Algoritmos: #11, #15, #347, #238, #20.
+Imutabilidade e cópia defensiva, records e value objects, encapsulamento e interfaces, `TimeWindow` imutável. A prática de seg 21/dez passa a ser o `InMemoryRepository<T, ID>` com um `copy` que só compila com o wildcard certo. Depois, até ter 29/dez: enums com comportamento e exceções de domínio. Algoritmos: #11, #15, #347, #238, #20.

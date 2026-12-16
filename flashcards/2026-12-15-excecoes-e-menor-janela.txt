@@ -1,0 +1,13 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#guid column:1
+#deck column:2
+#tags column:5
+w06-unchecked-01	JAVA::Exceções	Quando uma exceção deve ser unchecked?	Quando a culpa é de quem chamou (bug, contrato violado). O compilador não obriga a tratar.	semana06 excecoes
+w06-checked-01	JAVA::Exceções	Quando uma exceção deve ser checked?	Quando a culpa é de algo fora do programa e quem chama pode reagir. O compilador obriga a tratar ou declarar.	semana06 excecoes
+w06-throw-throws-01	JAVA::Exceções	Diferença entre <code>throw</code> e <code>throws</code>?	<code>throw</code> lança agora, no corpo. <code>throws</code> avisa na assinatura que o método pode lançar.	semana06 excecoes
+w06-criar-excecao-01	JAVA::Exceções	Ao criar sua exceção, o que a torna checked ou unchecked?	A classe mãe: <code>extends Exception</code> é checked; <code>extends RuntimeException</code> é unchecked.	semana06 excecoes
+w06-menor-janela-01	DSA::ARRAYS	Janela deslizante para a <b>menor</b> janela válida: quando encolher e onde registrar a resposta?	Encolhe <b>enquanto válida</b> e registra dentro do <code>while</code>, antes de cada encolhida.	semana06 sliding-window
+w06-janela-definicao-01	DSA::ARRAYS	O que é a técnica de janela deslizante (<i>sliding window</i>)?	Um trecho contíguo do array ou string, entre os índices <code>left</code> e <code>right</code>, que só andam para frente. O estado da janela se atualiza só com quem entra e quem sai, sem recalcular tudo: O(n).	semana06 sliding-window
+w06-janela-esqueleto-01	DSA::ARRAYS	Esqueleto da janela deslizante de tamanho variável (o <code>for</code> com o <code>while</code> dentro)?	<code>int left = 0; best = valor inicial;</code><br><code>for (int right = 0; right &lt; n; right++) {</code><br><code>&nbsp;&nbsp;entra(a[right]);</code><br><code>&nbsp;&nbsp;while (precisa encolher) { sai(a[left]); left++; }</code><br><code>&nbsp;&nbsp;atualiza best;</code><br><code>}</code><br>A maior janela encolhe enquanto está inválida e registra depois do <code>while</code>. A menor encolhe enquanto está válida e registra dentro dele.	semana06 sliding-window

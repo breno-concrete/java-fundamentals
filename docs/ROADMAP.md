@@ -109,6 +109,8 @@ Algoritmos: sliding window
 
 Decidido pelo Breno em 14/dez (férias, 4h por dia): fazer o que ficou para trás de 25/nov a 13/dez antes de seguir a linha. A partir de qua 30/dez volta a tabela da semana 6 em `Optional` (ter 15/dez abaixo), e as datas daqui para frente andam ~15 dias. As datas novas das etapas 2 a 5, e o que fazer com o fim do intensivo em 27/fev, se decidem no fechamento da etapa Java (house rule 5).
 
+**Ajuste de 15/dez:** o dia 14 terminou em 15/dez. De 16 a 19/dez a tabela anda um dia (generics classes em 16, métodos em 17, wildcards em 18, erasure no sáb 19), e o `InMemoryRepository<T, ID>` vira a prática de seg 21/dez. De 20/dez em diante, igual.
+
 | Dia | Aprender + praticar (2h) | Algoritmos (1h) |
 |---|---|---|
 | seg 14/dez | Exceções checked e unchecked; testar caminhos de falha | #209 |
