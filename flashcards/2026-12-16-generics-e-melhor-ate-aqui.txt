@@ -1,0 +1,12 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#guid column:1
+#deck column:2
+#tags column:5
+w06-generics-porque-01	JAVA::Generics	Que problema os genéricos resolvem, comparado a uma <code>List</code> sem <code>&lt;...&gt;</code>?	Levam o erro de tipo do tempo de execução (<code>ClassCastException</code> longe do bug) para o tempo de compilação, e tiram o cast manual.	semana06 generics
+w06-cast-escondido-01	JAVA::Generics	Com <code>List&lt;String&gt; nomes</code>, <code>String s = nomes.get(0)</code> não tem cast. Como funciona, se o <code>get</code> devolve <code>Object</code> depois do apagamento?	O compilador escreve o cast <code>(String)</code> no bytecode (cast escondido). É seguro porque ele já checou cada <code>add</code>.	semana06 generics
+w06-raw-vs-object-01	JAVA::Generics	Diferença entre um parâmetro <code>List</code> (tipo cru) e <code>List&lt;Object&gt;</code>?	O cru aceita uma <code>List&lt;String&gt;</code> sem checar (só aviso). <code>List&lt;Object&gt;</code> não aceita: erro de compilação, a checagem continua ligada.	semana06 generics
+w06-suppress-01	JAVA::Generics	Num <code>T item = (T) array[i]</code> sobre um <code>Object[]</code>: por que o aviso <i>unchecked</i>, e como silenciar direito (Item 29)?	Pelo apagamento, o <code>(T)</code> não checa nada em execução. Se a única entrada é <code>add(T)</code>, é seguro: <code>@SuppressWarnings("unchecked")</code> no menor escopo, com comentário dizendo por quê.	semana06 generics
+w06-melhor-ate-aqui-01	DSA::ARRAYS	Padrão "melhor até aqui" (<i>best so far</i>): quando usar?	Quando a resposta de cada posição depende do melhor elemento <b>antes</b> dela (máximo, mínimo). Guarda esse melhor numa variável: uma passada, O(n) tempo, O(1) espaço.	semana06 melhor-ate-aqui
+w06-melhor-ate-aqui-02	DSA::ARRAYS	Esqueleto do padrão "melhor até aqui" (ex.: maior queda de temperatura)? Qual a ordem dos dois passos no laço?	<code>melhor = a[0]; resp = 0;</code><br><code>for (j = 1; j &lt; n; j++) {</code><br><code>&nbsp;&nbsp;resp = max(resp, melhor - a[j]); // 1. usa o passado</code><br><code>&nbsp;&nbsp;melhor = max(melhor, a[j]);       // 2. atualiza o passado</code><br><code>}</code>	semana06 melhor-ate-aqui

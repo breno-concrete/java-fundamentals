@@ -6,5 +6,4 @@
 #tags column:5
 w01-hashmap-ordem-01	JAVA::Collection	Por que não se pode contar com a ordem ao percorrer um <code>HashMap</code>?	Ela segue os baldes (<i>buckets</i>), definidos pelo hash, e um resize pode mudá-la.	semana01 hashmap
 w01-map-vs-set-01	DSA::ARRAYS	Por que o Contains Duplicate resolve com <code>Set</code>, mas o Two Sum precisa de <code>Map</code>?	O primeiro só precisa saber <b>se</b> viu o valor; o segundo precisa saber <b>onde</b>, porque devolve o índice.	semana01 leetcode arrays-e-hashing contains-duplicate two-sum
-w01-contains-duplicate-01	DSA::ARRAYS	Contains Duplicate: o que o <code>HashSet</code> troca em relação a comparar todos os pares?	Gasta O(n) de espaço para baixar o tempo de O(n²) para O(n).	semana01 leetcode arrays-e-hashing contains-duplicate complexidade
 w01-declarar-interface-01	JAVA::Collection	Por que escrever <code>Map&lt;K, V&gt; m = new HashMap&lt;&gt;()</code> em vez de declarar como <code>HashMap</code>?	O código depende só do contrato de <code>Map</code>, então trocar a implementação muda uma palavra só.	semana01 collections interface

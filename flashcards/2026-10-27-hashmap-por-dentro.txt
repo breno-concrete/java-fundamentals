@@ -5,11 +5,8 @@
 #deck column:2
 #tags column:5
 w01-hashmap-o1-01	JAVA::Collection	Por que o <code>get</code> do <code>HashMap</code> é O(1) em média sem percorrer os elementos?	A chave calcula o índice do balde (<i>bucket</i>), e acessar uma posição de array é direto, não importa o tamanho.	semana01 hashmap
-w01-colisao-01	DSA::EDA	O que é uma colisão num hash map?	Duas chaves <b>diferentes</b> caindo no mesmo balde.	semana01 hashmap colisao
 w01-colisao-04	JAVA::Collection	Num <code>get</code> do <code>HashMap</code>, qual é o papel do <code>hashCode</code> e qual é o do <code>equals</code>?	<code>hashCode</code> escolhe o balde; <code>equals</code> escolhe o nó certo dentro dele.	semana01 hashmap colisao equals-hashcode
 w01-resize-01	JAVA::Collection	No <code>HashMap</code>, quando acontece o redimensionamento (<i>resize</i>)?	Quando o <code>size</code> fica maior que capacidade × 0.75 (fator de carga, <i>load factor</i>); a capacidade dobra.	semana01 hashmap resize
 w01-rehash-01	DSA::EDA	No resize de um hash map, por que não dá para copiar os baldes posição por posição?	O índice depende da capacidade; com a nova, cada chave tem outro índice e o <code>get</code> abriria o balde errado.	semana01 hashmap resize
-w01-loadfactor-01	JAVA::Collection	Por que o fator de carga padrão do <code>HashMap</code> é 0.75?	É um meio-termo: menor desperdiça memória com baldes vazios; maior aumenta as colisões e o tamanho das listas.	semana01 hashmap resize
-w01-treeify-01	JAVA::Collection	No <code>HashMap</code> do Java 8+, quando a lista de um balde vira árvore?	Quando passa de 8 nós e a tabela tem pelo menos 64 baldes.	semana01 hashmap arvore
 w01-complexidade-01	JAVA::Collection	Complexidade do <code>get</code> no <code>HashMap</code> do Java 8+: média e pior caso?	Média O(1); pior caso O(log n), com o balde virando árvore (com lista era O(n)).	semana01 hashmap complexidade
 w01-tdd-01	Testes de Software	No TDD, por que ver o teste falhar (vermelho) antes de escrever o código?	Prova que o teste testa alguma coisa; um teste que nunca falhou pode estar passando por acaso.	semana01 tdd

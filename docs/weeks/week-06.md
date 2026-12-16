@@ -7,7 +7,7 @@
 ## Metas da semana
 
 - [x] `push` na pilha cheia lança, com teste, e saber dizer por que é unchecked (15/dez)
-- [ ] `DynamicArray<T>` genérico com crescimento, sem cast no código de quem usa
+- [x] `DynamicArray<T>` genérico com crescimento, sem cast no código de quem usa (16/dez)
 - [ ] Um método genérico com tipo limitado (`<T extends Comparable<T>>`) e um `copy` com wildcard
 - [ ] `InMemoryRepository<T, ID>` (passou para a prática de seg 21/dez)
 - [ ] #209, #121, #424, #125 e #167 registrados no `TRACKER.md`
@@ -32,8 +32,10 @@ Usado para terminar o dia 14 (05:45–08:05). A recuperação anda um dia até s
 
 ### qua 16/dez
 
-- [ ] Aprender + praticar (2h): Generics: classes, `DynamicArray<T>` com crescimento num caminho só
-- [ ] Algoritmos (1h): #121
+Começou às 05:38, adiantado: horas 1 e 2 terminaram 40 e 13 min antes.
+
+- [x] Aprender + praticar (2h): Generics: classes, `DynamicArray<T>` com crescimento num caminho só. 5/5 verdes; `IndexOutOfBoundsException` escolhida sozinho com o porquê
+- [x] Algoritmos (1h): #121, sozinho em ~25 min
 - [ ] Projeto (1h)
 
 ### qui 17/dez
@@ -51,7 +53,7 @@ Usado para terminar o dia 14 (05:45–08:05). A recuperação anda um dia até s
 ### sáb 19/dez
 
 - [ ] Aprender + praticar (2h): Type erasure e seus limites
-- [ ] Algoritmos (1h): #167 e revisões (#3 D+10)
+- [ ] Algoritmos (1h): #167 e revisões (#3 D+10, #121 D+3)
 - [ ] Carreira (1h)
 
 ## Próxima semana (recuperação, parte 2)

@@ -10,4 +10,3 @@ w01-generics-array-02	JAVA::Generics	Por que Java proíbe criar array de tipo ge
 w01-aninhada-03	JAVA::Classes	Numa classe aninhada, o que significa <code>static</code>?	Que ela não carrega uma referência escondida para um objeto da classe de fora.	semana01 classes-aninhadas
 w01-equals-identidade-01	JAVA::OO	Diferença entre <code>==</code> e <code>equals</code> em objetos?	<code>==</code> pergunta se é o mesmo objeto (referência); <code>equals</code>, se o conteúdo é igual.	semana01 equals
 w01-integer-cache-01	JAVA::Classes	Por que <code>Integer a = 2, b = 2; a == b</code> dá <code>true</code>, mas com 1000 dá <code>false</code>?	Java reaproveita os <code>Integer</code> de -128 a 127 (cache); 1000 vira dois objetos diferentes.	semana01 autoboxing equals
-w01-tdd-verde-01	Testes de Software	Os testes estão verdes: por que isso não prova que o código está certo?	O teste só pega os casos que exercita (ex.: sobrescrever a cabeça, não um nó do meio).	semana01 tdd

@@ -6,8 +6,6 @@
 #tags column:5
 w05-heranca-03	JAVA::OO	Construtores são herdados? Como a filha monta a parte do pai?	Não são herdados. A filha chama <code>super(...)</code>, obrigatoriamente na primeira linha do construtor.	semana05 heranca super
 w05-heranca-05	JAVA::OO	O pai tem <code>addInterest()</code> que chama <code>deposit(...)</code>, e a filha sobrescreve <code>deposit</code>. Num objeto da filha, qual <code>deposit</code> roda?	O da filha: o despacho dinâmico vale também para chamadas escritas dentro do código do pai.	semana05 heranca polimorfismo
-w05-base-fragil-02	JAVA::OO	Por que o <code>InstrumentedHashSet</code> conta em dobro no <code>addAll</code>?	O <code>addAll</code> herdado de <code>AbstractCollection</code> chama <code>add(e)</code> para cada elemento, e roda o <code>add</code> sobrescrito, que conta de novo.	semana05 heranca base-fragil item18
 w05-base-fragil-04	JAVA::OO	O que é o problema da classe base frágil?	A filha depende de como o pai foi feito por dentro; uma mudança interna no pai quebra a filha sem ela mudar.	semana05 heranca base-fragil item18
 w05-composicao-01	JAVA::OO	O que é composição com encaminhamento (<i>forwarding</i>)?	A classe tem um objeto num campo <code>private final</code> e repassa as chamadas a ele ("tem um" em vez de "é um").	semana05 composicao item18
 w05-heranca-quando-01	JAVA::OO	Quando <code>extends</code> é aceitável, segundo o Item 18?	Quando toda B é de fato uma A ("é um") e o pai é seu ou foi feito e documentado para herança.	semana05 heranca composicao item18
-w05-heranca-quando-02	JAVA::OO	Qual erro de herança o próprio JDK cometeu com <code>java.util.Stack</code>?	<code>Stack extends Vector</code>: dá para inserir no meio da pilha com <code>add(0, x)</code>.	semana05 heranca pilha item18

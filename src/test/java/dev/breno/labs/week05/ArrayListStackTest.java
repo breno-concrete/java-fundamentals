@@ -25,7 +25,7 @@ class ArrayListStackTest {
     }
 
     @Test
-    void inheritedMethod() {
+    void inheritedAddFirstBreaksLifo() {
 
         String a = "a";
         String b = "b";

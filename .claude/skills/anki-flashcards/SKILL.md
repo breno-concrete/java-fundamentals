@@ -1,11 +1,11 @@
 ---
 name: anki-flashcards
-description: Gera poucos flashcards conceituais (6 a 8 por sessão, no máximo) num arquivo .txt pronto para importar no Anki, só com os conceitos centrais da teoria e o padrão do LeetCode. Use quando Breno pedir "flashcards", "cards", "anki", "gera os cards da sessão", "revisão espaçada" ou "transforma isso em card", mesmo sem essas palavras exatas, desde que o pedido seja transformar o que foi estudado em cards.
+description: Gera poucos flashcards conceituais (6 a 8 por sessão, no máximo) num arquivo .txt e já envia para o Anki pelo AnkiConnect, só com os conceitos centrais da teoria e o padrão do LeetCode. Também limpa (poda) os baralhos dele com critério. Use quando Breno pedir "flashcards", "cards", "anki", "gera os cards da sessão", "revisão espaçada", "transforma isso em card" ou "limpa/apaga os cards inúteis", mesmo sem essas palavras exatas.
 ---
 
 # Flashcards Anki da sessão
 
-Objetivo: **poucos cards que valem a revisão**, num arquivo que o Anki importa direto, sem configurar nada. Não é cobrir tudo o que apareceu na sessão.
+Objetivo: **poucos cards que valem a revisão**, gravados num arquivo do repo e enviados direto para o Anki dele. Não é cobrir tudo o que apareceu na sessão.
 
 ## Quanto e de onde (regra do Breno, 15/dez/2026)
 
@@ -56,19 +56,46 @@ Pergunta, resposta, cloze, campo extra e tags: **sempre em português**, mesmo q
 - Caminho: `flashcards/AAAA-MM-DD-<tema-curto>.txt`.
 - Formato: copie o cabeçalho de [template.txt](template.txt). Separador é **TAB**. Uma linha por card.
 - Colunas: `guid` ⇥ `baralho` ⇥ `frente` ⇥ `verso` ⇥ `tags`.
-- **guid** estável e único: `wNN-<conceito>-NN` (ex.: `w06-checked-01`). Reimportar o mesmo guid **atualiza** o card em vez de duplicar.
+- **guid** estável e único: `wNN-<conceito>-NN` (ex.: `w06-checked-01`). É a identidade do card: o script do passo 4 grava como tag `repo-id::<guid>` e, por ela, atualiza em vez de duplicar.
 - **tags** em português, separadas por espaço, sem espaço dentro: `semana06 excecoes`.
 - HTML ligado: quebra de linha é `<br>`, código é `<code>…</code>`, negrito `<b>`. Escape `<` e `>` dentro de código como `&lt;` `&gt;`.
 - **Proibido** TAB ou quebra de linha real dentro de um campo.
-- Cloze só se for mesmo o melhor formato, num segundo arquivo `…-cloze.txt` com `#notetype:Cloze`; conta no teto de 8.
+- Cloze só se for mesmo o melhor formato, num segundo arquivo `…-cloze.txt` com `#notetype:Cloze`; conta no teto de 8. O script só envia o tipo básico: cloze vai pela importação manual (Anki → Arquivo → Importar).
 
 Valide: `awk -F'\t' '!/^#/ && NF!=5 {print FILENAME": linha "NR" tem "NF" colunas"}' flashcards/<arquivo>.txt` não pode imprimir nada.
 
-## Passo 4: entregar
+## Passo 4: enviar para o Anki e entregar
 
-Mostre a Breno os cards em tabela (frente, verso, baralho) para ele revisar antes de importar, diga o caminho do arquivo, os baralhos novos e como importar:
+O AnkiConnect está instalado no Anki do Breno (16/dez/2026). Envie os cards **sem pedir**:
 
-> Anki → Arquivo → Importar → escolha o `.txt`. O cabeçalho já define separador, tipo de nota, coluna de baralho, guid e tags. Se o Anki estiver em português e não achar o tipo "Basic", escolha **Básico** na tela de importação.
+```bash
+python .claude/skills/anki-flashcards/anki_sync.py flashcards/<arquivo>.txt
+```
+
+- O script marca cada nota com a tag `repo-id::<guid>`. Rodar de novo **não duplica**: atualiza frente, verso, baralho e tags. Então, se Breno pedir para mudar um card depois, corrija o `.txt` e rode de novo.
+- Cards importados antes do script (sem a tag) são achados pela frente, entre as notas com tag `semana*`, e ganham a tag na primeira rodada.
+- `--dry-run` mostra o que seria criado ou atualizado, sem mexer no Anki.
+- **Anki fechado** (o script diz "AnkiConnect não respondeu"): avise em uma linha e siga. O arquivo fica no repo; rode o script na próxima vez que o Anki estiver aberto. Não use a importação manual do `.txt` em cards que o script já criou: a importação manual casa pelo guid interno do Anki, e criaria duplicatas.
+
+Depois mostre a Breno os cards em tabela (frente, verso, baralho), o resultado do script ("N criados, M atualizados"), o caminho do arquivo e os baralhos novos. Se ele quiser mudar algum, corrija o `.txt` e rode o script de novo.
+
+## Limpar cards (poda)
+
+Quando Breno pedir para apagar os cards inúteis de um baralho (os do repo ou os que ele fez à mão):
+
+1. **Backup antes de apagar**, sempre: `exportPackage` do baralho com `includeSched: true` em `C:\Users\breno\Documents\anki-backups\AAAA-MM-DD-<baralho>.apkg`. Para desfazer, `importPackage` do backup traz as notas de volta com o histórico, e aí se apaga de novo só o que deve sair.
+2. Leia todas as notas (`findNotes` + `notesInfo`) e classifique.
+3. **É lixo:**
+   - repetido: o mesmo conceito, com a mesma pergunta, já está em outro card (fica o melhor);
+   - resposta vazia;
+   - do domínio de um projeto (ex.: `Ensaio`);
+   - lista para decorar ("as 6 interfaces"), quando cada item já tem card;
+   - detalhe de API que a documentação resolve (`@NotBlank`, uma propriedade de config);
+   - exemplo solto (`page(0,10)`), curiosidade de versão.
+4. **Não é lixo (lição de 16/dez/2026):** card de definição de conceito, "o que é X" ou "por que X existe", mesmo que pareça básico ("O que é uma Collection?", "O que é paginação?"). Breno quer esses. Na dúvida, fica.
+5. **Resposta errada:** corrija o verso (`updateNoteFields`) se o conceito vale; apague só se o conceito já tem outro card.
+6. Apague (`deleteNotes`; baralho inteiro com `deleteDecks` e `cardsToo: true`) e entregue uma tabela por baralho: quantos saíram e por quê, mais as correções feitas.
+7. Se cortar card dos arquivos do repo, apague também a nota no Anki (pela tag `repo-id::<guid>`): tirar a linha do `.txt` não apaga nada no Anki.
 
 ## Exemplo (sessão de exceções + #209, 15/dez/2026: 5 cards)
 
