@@ -4,11 +4,11 @@ import dev.breno.labs.week03.Version;
 import org.junit.jupiter.api.Test;
 
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.NoSuchElementException;
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.*;
 
 public class GenericUtilsTest {
 
@@ -38,5 +38,17 @@ public class GenericUtilsTest {
         List<Integer> empty = List.of();
         assertThrows(NoSuchElementException.class, () -> GenericUtils.max(empty));
 
+    }
+
+
+    @Test
+    void copyWorksToDestination() {
+        List<Integer> source = new ArrayList<>(List.of(1, 2, 3));
+        List<Number> destination =  new ArrayList<>(List.of(0.5));
+
+        GenericUtils.copy(source, destination);
+
+        assertEquals(List.of(0.5, 1, 2, 3), destination);
+        assertEquals(List.of(1, 2, 3), source);
     }
 }

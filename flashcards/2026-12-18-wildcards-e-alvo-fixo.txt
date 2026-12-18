@@ -1,0 +1,11 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#guid column:1
+#deck column:2
+#tags column:5
+w06-invariancia-01	JAVA::Generics	<code>Integer</code> é subclasse de <code>Number</code>. Por que <code>List&lt;Integer&gt;</code> não é uma <code>List&lt;Number&gt;</code>?	Senão daria para adicionar um <code>Double</code> pela <code>List&lt;Number&gt;</code> na mesma lista de <code>Integer</code>. Genéricos são invariantes.	semana06 generics
+w06-wildcard-extends-01	JAVA::Generics	Numa <code>List&lt;? extends Number&gt;</code>, o que dá para ler e o que dá para adicionar?	Lê como <code>Number</code>. Não adiciona (só <code>null</code>): o tipo real da lista é desconhecido.	semana06 generics wildcards
+w06-wildcard-super-01	JAVA::Generics	Numa <code>List&lt;? super Integer&gt;</code>, o que dá para adicionar e o que dá para ler?	Adiciona <code>Integer</code>. A leitura só garante <code>Object</code>.	semana06 generics wildcards
+w06-pecs-01	JAVA::Generics	O que significa PECS (<i>Producer Extends, Consumer Super</i>)?	Parâmetro que <b>produz</b> valores para o método: <code>? extends</code>. Que <b>consome</b> valores: <code>? super</code>.	semana06 generics wildcards
+w06-janela-alvo-fixo-01	DSA::ARRAYS	Janela deslizante quando não se sabe qual letra manter (alfabeto de 26): como resolver?	Fixa uma letra como alvo, roda a janela, repete para as 26 e guarda o melhor. O(26n) = O(n).	semana06 sliding-window

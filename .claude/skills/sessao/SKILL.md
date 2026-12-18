@@ -66,6 +66,16 @@ O dia é para **aprender**: explicação e exemplo antes, prática depois. Nunca
 - O exemplo resolvido é parecido, nunca o exercício dele. **Não escreva `src/`.**
 - Em algoritmos, o exemplo do padrão não pode ser a solução do problema do dia. Sem dica nos minutos sozinho.
 
+### Ser claro (pedido do Breno em 18/dez: a confusão vinha se repetindo em todas as sessões)
+
+Antes de enviar uma explicação, confira:
+
+- **Código completo na própria mensagem.** Toda variável usada aparece declarada ali, mesmo que já tenha aparecido antes (`sum(ints)` sem o `List<Integer> ints` pareceu um `int`).
+- **Nomes que não se confundem com tipos:** `integerList`, não `ints`.
+- **Sem pular passos.** Se algo passou a compilar ou a falhar, mostre o antes, o que mudou e o depois, nessa ordem.
+- **Uma frase, uma ideia**, em palavras simples. Nada de "isto", "a primeira linha" ou "agora" sem dizer do que se trata.
+- **A pergunta no fim é uma só** e aponta para uma linha de código nomeada.
+
 ## 4. Tempo
 
 - Confira com `date` a cada troca de bloco e anote o início no arquivo do dia.

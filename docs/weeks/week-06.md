@@ -8,7 +8,7 @@
 
 - [x] `push` na pilha cheia lança, com teste, e saber dizer por que é unchecked (15/dez)
 - [x] `DynamicArray<T>` genérico com crescimento, sem cast no código de quem usa (16/dez)
-- [ ] Um método genérico com tipo limitado (`<T extends Comparable<T>>`, feito em 17/dez) e um `copy` com wildcard
+- [x] Um método genérico com tipo limitado (`<T extends Comparable<T>>`, 17/dez) e um `copy` com wildcard (18/dez)
 - [ ] `InMemoryRepository<T, ID>` (passou para a prática de seg 21/dez)
 - [ ] #209, #121, #424, #125 e #167 registrados no `TRACKER.md`
 
@@ -47,15 +47,15 @@ Começou às 05:38, adiantado: horas 1 e 2 terminaram 40 e 13 min antes.
 
 ### sex 18/dez
 
-- [ ] Aprender + praticar (1h): Wildcards: `? extends` e `? super` (PECS)
-- [ ] Algoritmos (1h): #424 pendente; #125 (two pointers); D+3 do #209
+- [x] Aprender + praticar (1h): Wildcards: `? extends` e `? super` (PECS). `copy` verde
+- [x] Algoritmos (1h): #424 fechado (com ajuda) e D+3 do #209; o #125 foi para sábado
 - [ ] Projeto (1h)
 - [ ] HUB (1h)
 
 ### sáb 19/dez
 
 - [ ] Aprender + praticar (1h): Type erasure e seus limites
-- [ ] Algoritmos (1h): #167 e revisões (#3 D+10, #121 D+3)
+- [ ] Algoritmos (1h): #125, #167 e revisões (#3 D+10, #121 D+3)
 - [ ] Carreira (1h)
 - [ ] HUB (1h)
 

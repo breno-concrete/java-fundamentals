@@ -18,4 +18,14 @@ class LongestRepeatingCharacterReplacementTest {
         assertEquals(4, longest.characterReplacement("AABABBA", 1));
     }
 
+    @Test
+    void test3() {
+        assertEquals(4, longest.characterReplacement("AAAA", 0));
+    }
+
+    @Test
+    void test4() {
+        assertEquals(4, longest.characterReplacement("BBBB", 0));
+    }
+
 }

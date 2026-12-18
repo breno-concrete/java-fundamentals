@@ -22,4 +22,12 @@ public class GenericUtils {
 
         return biggest;
     }
+
+
+    public static <E> void copy(List<? extends E> source, List<? super E> destination) {
+        for(E element: source){
+            destination.add(element);
+        }
+
+    }
 }

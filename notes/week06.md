@@ -47,6 +47,17 @@
   - Classe utilitária: só métodos `static` (`Math`, `Collections`)
 - Prática (17/dez): `GenericUtils.max` em `week06`, testado com `Integer`, `String` e `Version` (de `week03`, que já existia), maior no meio. Lista vazia: `NoSuchElementException`, explícita
 - Algoritmos (17/dez): padrão no #1004 (no máximo k zeros na janela); #424 não fechado
+- Generics: wildcards (18/dez), Item 31
+  - **Invariância:** `Integer` é subclasse de `Number`, mas `List<Integer>` não é `List<Number>`: senão um `Double` entraria na lista de inteiros
+  - `?` é "um tipo específico que eu não sei qual é". `List<? extends Number>` aceita lista de `Number` ou subclasse: lê como `Number`, não adiciona
+  - `List<? super Integer>` aceita lista de `Integer` ou de um pai: adiciona `Integer`, a leitura só garante `Object`
+  - **PECS:** quem produz para o método usa `extends`; quem consome usa `super`
+  - `List.of` não deixa `add`/`remove`/`clear`; para uma lista que muda, `new ArrayList<>(List.of(...))`
+  - Copiar não altera a origem; o que esvazia a origem é mover
+- Prática (18/dez): `GenericUtils.copy(List<? extends E>, List<? super E>)`, assinatura certa sozinho
+- Algoritmos (18/dez)
+  - #424: o que se compara com `k` é o número de trocas (quem **não** é a letra mantida). Devolve-se a troca quando sai pelo `left` uma letra que custou. Alfabeto de 26: roda a janela uma vez por letra, zerando `left` e o contador, `best` fora
+  - #209 D+3 do zero, sozinho, com o caso sem resposta certo
 
 ## Consigo explicar sem consultar (perguntas do diagnóstico)
 - [x] Por que a composição impede o `addFirst` *14/dez: não entendeu a pergunta e chutou que conseguia; explicado (lista `private`, só os métodos públicos que eu escolhi).* Revisar.
@@ -54,7 +65,10 @@
 - [ ] Qual exceção para a pilha cheia *15/dez: escolheu `IndexOutOfBoundsException`; é `IllegalStateException` (é o estado, não um índice).*
 - [x] Onde o compilador cobra uma checked *15/dez: previu `push` e os testes; o 1º erro foi no próprio `push`. Viu sozinho que só os `push` fora da lambda quebram.*
 - [ ] Quando vale a pena uma checked *15/dez: não entendeu "valeu a pena?"; explicado custo vs benefício.*
-- [ ] Por que o `while` dentro do `for` é O(n) *15/dez: "o while roda no máximo N vezes"; certo se for no total, faltou dizer "no total" e o porquê (`left` só anda para frente).*
+- [x] Por que o `while` dentro do `for` é O(n) *15/dez: faltou "no total". 18/dez: "`left` só anda para frente, no máximo n vezes no total", sozinho.*
+- [x] `flexible(stringList)` com `List<? extends Number>` compila? *18/dez: certo sozinho, `String` não estende `Number`.*
+- [x] `Integer number = list.get(0)` numa `List<? super Integer>` *18/dez: certo sozinho, não compila.*
+- [x] Tempo e espaço do #424 *18/dez: O(n) (26 é constante) e O(1), certos.*
 - [x] Tempo e espaço do #3 *15/dez: tempo certo; espaço O(n) como teto, o preciso é O(min(n, k)).*
 - [x] Por que `new T[10]` não compila *16/dez: "Java não cria array de algo que não sabe o que é": a ideia certa; faltavam os nomes (apagamento; o array checa o tipo em execução).*
 - [ ] O que o `ArrayList<E>` usa por dentro *16/dez: "cria um objeto ArrayList na memória"; é um `Object[]` com `(E)` na saída. Explicado.*
@@ -77,6 +91,8 @@
 - (17/dez) Maior sempre numa ponta da lista nos testes do `max`: passava com um `max` errado
 - (17/dez) Lista vazia: o teste ficava verde sem regra, por causa do `getFirst()`
 - (#424, 17/dez) Contou a letra mantida no lugar das que precisam trocar; testes passaram por coincidência
+- (prática, 18/dez) `List.of` no teste do `copy` (imutável), e `source.clear()` no `copy`, copiado do `emptyInto` do exemplo
+- (#424, 18/dez) No `while`, olhou `charAt(right)` no lugar de `charAt(left)`
 
 ## Dúvidas para levar ao tutor (IA)
 - ~~Por que preciso de `extends Exception`? Não é só uma checked nova?~~ *Respondida em 15/dez: é o `extends Exception` que a torna checked.*
