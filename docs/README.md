@@ -5,7 +5,7 @@ Código fica em `src/`, anotações pessoais em `notes/`, LeetCode em `leetcode/
 
 | Arquivo | Para quê | Quem atualiza / quando |
 |---|---|---|
-| [ROADMAP.md](ROADMAP.md) | Intensivo dia a dia até 27/fev/2027 (4h por dia), depois semana a semana até mai/2028 e o caminho até 2030 | Só no fim de uma etapa ou se as horas mudarem (regra 5) |
+| [ROADMAP.md](ROADMAP.md) | Intensivo dia a dia até 27/fev/2027 (4h por dia: 2h de estudo, projeto e HUB), depois semana a semana até mai/2028 e o caminho até 2030 | Só no fim de uma etapa ou se as horas mudarem (regra 5) |
 | [weeks/week-NN.md](weeks/) | Plano detalhado da semana, dia a dia, com checkboxes | Criado no domingo a partir do ROADMAP · marcado durante a semana |
 | [learner/PROFILE.md](learner/PROFILE.md) | Quem é o Breno, o que já sabe, como ensinar | Quando algo muda no contexto (estágio, faculdade, projetos) |
 | [learner/PROGRESS.md](learner/PROGRESS.md) | Estado atual: semana, carga, projeto ativo, etapas, lacunas abertas | No fim de cada sessão e de cada etapa |

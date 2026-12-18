@@ -1,0 +1,11 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#guid column:1
+#deck column:2
+#tags column:5
+w06-metodo-generico-01	JAVA::Generics	Num método genérico, onde se declara o <code>&lt;T&gt;</code>, e quando o compilador descobre quem é o <code>T</code>?	Antes do tipo de retorno: <code>static &lt;T&gt; T first(List&lt;T&gt; l)</code>. O <code>T</code> é inferido em cada chamada, pelos argumentos.	semana06 generics
+w06-limite-porque-01	JAVA::Generics	Por que <code>static &lt;T&gt; T max(List&lt;T&gt;)</code> não consegue chamar <code>compareTo</code>?	Com <code>T</code> sem limite, o compilador só garante o que existe em <code>Object</code>. O método tem que valer para qualquer <code>T</code>.	semana06 generics
+w06-limite-extends-01	JAVA::Generics	O que <code>&lt;T extends Comparable&lt;T&gt;&gt;</code> exige, e o <code>T</code> vira o quê no apagamento?	Que <code>T</code> saiba se comparar com outro <code>T</code> (<code>extends</code> vale para interface). Apagado, vira <code>Comparable</code>, não <code>Object</code>.	semana06 generics
+w06-tipo-explicito-01	JAVA::Generics	Por que <code>max(List.of())</code> não compila com <code>T extends Comparable&lt;T&gt;</code>, e como resolver?	Sem elementos, o compilador infere <code>Object</code>, que não cumpre o limite. Dizer o tipo: <code>List.&lt;Integer&gt;of()</code>.	semana06 generics
+w06-janela-limite-k-01	DSA::ARRAYS	Janela deslizante com "no máximo k elementos ruins": qual é a regra e o que fazer quando ela estoura?	Válida se ruins ≤ k. <code>right</code> cresce; enquanto ruins &gt; k, <code>left</code> avança. Depois registra o tamanho.	semana06 sliding-window

@@ -1,6 +1,6 @@
 ---
 name: sessao
-description: "Conduz a sessão diária de estudo do Breno, de 4h (intensivo) ou de 2h (dia curto ou pós-intensivo): abre o dia, ensina, pratica, faz algoritmos, fecha e passa para a hora de projeto. Use quando ele disser 'bora', 'começar', 'sessão', 'continuar', '/sessao', '/sessao 4h', '/sessao 2h', 'só tenho 2 horas' ou 'parei'."
+description: "Conduz a sessão diária de estudo do Breno, de 4h (intensivo) ou de 2h (dia curto ou pós-intensivo): abre o dia, ensina e pratica, faz algoritmos, fecha e passa para as horas de projeto e HUB. Use quando ele disser 'bora', 'começar', 'sessão', 'continuar', '/sessao', '/sessao 4h', '/sessao 2h', 'só tenho 2 horas' ou 'parei'."
 ---
 
 # Sessão diária
@@ -29,23 +29,23 @@ O dia é para **aprender**: explicação e exemplo antes, prática depois. Nunca
 
 | Hora | Bloco | Minutos |
 |--:|---|---|
-| 1 | Aprender | 10 relembrar · 20 explicar · 20 exemplo resolvido · 10 dúvidas |
-| 2 | Praticar | 60 de código dele, teste primeiro |
-| 3 | Algoritmos | 15 padrão em outro exemplo · 30 sozinho · 15 solução e revisão |
-| 4 | Fechar e projeto | 10 fechamento · 50 projeto |
+| 1 | Aprender + praticar | 5 relembrar · 10 explicar · 10 exemplo resolvido · 30 código dele, teste primeiro · 5 dúvidas |
+| 2 | Algoritmos | 15 padrão em outro exemplo · 30 sozinho · 15 solução e revisão |
+| 3 | Fechar e projeto | 10 fechamento · 50 projeto |
+| 4 | HUB | no repo dele, uma linha no arquivo do dia |
 
-- **Segunda:** as horas 1 e 2 são prática do que já foi ensinado (exceção: 23/nov/2026).
-- **Sábado:** as horas 1 e 2 constroem o programa da semana. A hora 4 é carreira.
+- **Desde 17/dez (decidido pelo Breno):** o volume de aprender + praticar é o mesmo das 2h antigas, numa hora só (ele já fazia as duas em ~1h). Se a hora 1 estourar, avise e mova o resto, sem invadir algoritmos.
+- **Segunda:** a hora 1 é prática do que já foi ensinado (exceção: 23/nov/2026).
+- **Sábado:** a hora 1 constrói o programa da semana. A hora 3 é carreira (o HUB continua).
 
 ### 2h curto (dia ruim dentro do intensivo)
 
 | Hora | Bloco | Minutos |
 |--:|---|---|
-| 1 | Aprender | igual ao modo 4h |
-| 2 | Praticar e fechar | 50 prática · 10 fechamento |
+| 1 | Aprender + praticar | igual ao modo 4h |
+| 2 | Algoritmos e fechar | 15 padrão · 30 sozinho · 10 solução · 5 fechamento |
 
-- Saem algoritmos e projeto. O problema do dia vai para o sábado e não dobra amanhã.
-- No segundo dia curto seguido, a hora 2 vira algoritmos, para o padrão não morrer.
+- Saem projeto e HUB. O problema do dia vai para o sábado e não dobra amanhã.
 
 ### 2h normal (depois do intensivo)
 
@@ -77,6 +77,7 @@ O dia é para **aprender**: explicação e exemplo antes, prática depois. Nunca
 - Projeto se planeja e se registra **no repo dele**. Aqui fica uma linha no arquivo do dia.
 - **Um projeto ativo por vez**, escolhido pelo Breno. Se não disse qual, siga o último registrado. Se não houver, pergunte em uma linha.
 - Passe o bastão: "abra o Claude Code em `<repo>`". Lá valem o `CLAUDE.md` e as skills daquele repo.
+- O HUB (hora 4 do intensivo) funciona igual: planejado no repo dele, uma linha aqui.
 - A hora termina com algo pequeno pronto: um commit, um teste verde ou um passo de deploy.
 - No sábado do intensivo, vira carreira: candidaturas, CV, LinkedIn, contatos. Antes de sugerir vaga, confira formatura (jul/2030), cidade e carga horária.
 

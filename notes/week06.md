@@ -39,6 +39,14 @@
   - Padrão "melhor até aqui" (*best so far*): quando a resposta depende do melhor elemento **antes** da posição, guarda ele numa variável; uma passada, O(n) tempo, O(1) espaço. Ordem no laço: usa o passado, depois atualiza. Exemplo: maior queda de temperatura (máximo à esquerda menos o dia atual)
   - #121 Best Time to Buy and Sell Stock sozinho: menor preço até aqui
   - O tempo do LeetCode (1 ms) é ruído; `Math.max`/`Math.min` são intrínsecos do JIT (viram a mesma instrução do ternário). Legibilidade primeiro
+- Generics: métodos e tipos limitados (17/dez), Item 30
+  - Método genérico: o `<T>` se declara antes do tipo de retorno (`static <T> T first(List<T> list)`) e vale só ali; é inferido pelos argumentos em cada chamada
+  - `<T>` puro só garante o que existe em `Object`, então `compareTo` não compila. `<T extends Comparable<T>>` limita o `T` (o `extends` vale para interface); no apagamento `T` vira `Comparable`
+  - `T` só aceita tipo de referência: `swap(new int[]{1, 2}, 0, 1)` não compila
+  - `List.of()` sem elementos vira `List<Object>` e não cumpre o limite; dizer o tipo (`List.<Integer>of()` ou variável tipada)
+  - Classe utilitária: só métodos `static` (`Math`, `Collections`)
+- Prática (17/dez): `GenericUtils.max` em `week06`, testado com `Integer`, `String` e `Version` (de `week03`, que já existia), maior no meio. Lista vazia: `NoSuchElementException`, explícita
+- Algoritmos (17/dez): padrão no #1004 (no máximo k zeros na janela); #424 não fechado
 
 ## Consigo explicar sem consultar (perguntas do diagnóstico)
 - [x] Por que a composição impede o `addFirst` *14/dez: não entendeu a pergunta e chutou que conseguia; explicado (lista `private`, só os métodos públicos que eu escolhi).* Revisar.
@@ -65,6 +73,10 @@
 - (prática, 16/dez) `get` checava só `i > size - 1`, sem o `i < 0`; o teste do `-1` passava sem a guarda (subclasse, ver acima). Previu vermelho, deu verde
 - (prática, 16/dez) `import java.io.ObjectStreamException` sem uso, posto pelo IDE
 - (#121, 16/dez) No if/else, `minPrice = Math.min(minPrice, prices[j])` dentro do `else`, onde o `if` já decidiu que `prices[j]` é o menor
+- (17/dez) `import java.awt.*` posto pelo IDE no lugar de `java.util.List`
+- (17/dez) Maior sempre numa ponta da lista nos testes do `max`: passava com um `max` errado
+- (17/dez) Lista vazia: o teste ficava verde sem regra, por causa do `getFirst()`
+- (#424, 17/dez) Contou a letra mantida no lugar das que precisam trocar; testes passaram por coincidência
 
 ## Dúvidas para levar ao tutor (IA)
 - ~~Por que preciso de `extends Exception`? Não é só uma checked nova?~~ *Respondida em 15/dez: é o `extends Exception` que a torna checked.*

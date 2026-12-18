@@ -3,8 +3,8 @@
 ## Quem
 - Breno — estudante na UnB, estagiário, vem de Java/backend.
 - Objetivo: **grande empresa de tecnologia, muito acima da média**. Formatura em jul/2030 (ver "The goal" no [ROADMAP](../ROADMAP.md)).
-- Carga: **4h por dia, todos os dias, de 23/nov/2026 a 27/fev/2027** (3h de estudo + 1h de projeto ou carreira). Depois, 1h + 1h. Projetos ficam nos repos deles.
-- **HUB** (pesquisa, 25 min por dia útil), acompanhado em outro repo.
+- Carga: **4h por dia, todos os dias, de 23/nov/2026 a 27/fev/2027** (desde 17/dez: 1h de aprender + praticar, 1h de algoritmos, 1h de projeto ou carreira, 1h de HUB). Depois, 1h + 1h. Projetos ficam nos repos deles.
+- **HUB** (pesquisa): 1h por dia no intensivo, acompanhado em outro repo.
 
 ## O que já sei
 <!-- Preencha: o que usa no dia a dia sem pensar, o que usa sem entender por dentro. -->

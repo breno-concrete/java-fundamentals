@@ -2,13 +2,13 @@
 
 13 a 19/dez/2026 · Etapa 1, Java de verdade · Algoritmos: fim do sliding window, two pointers
 
-**Decidido pelo Breno em 14/dez (férias, 4h por dia):** fazer o atraso de 25/nov a 13/dez antes de seguir a linha do roadmap. A recuperação vai de 14 a 29/dez; a linha da semana 6 do roadmap (`Optional`) recomeça em qua 30/dez, e tudo dali para frente anda ~15 dias. As datas exatas das etapas seguintes se decidem no fechamento da etapa Java. Cortados da lista: #283 e #567 (entram só se sobrar tempo num misto de sábado); #128 vai para um misto.
+**Decidido pelo Breno em 14/dez (férias, 4h por dia):** fazer o atraso de 25/nov a 13/dez antes de seguir a linha do roadmap. A recuperação vai de 14 a 29/dez; a linha da semana 6 do roadmap (`Optional`) recomeça em qua 30/dez, e tudo dali para frente anda ~15 dias. As datas exatas das etapas seguintes se decidem no fechamento da etapa Java. **Desde 17/dez (Breno):** aprender + praticar numa hora só, com o mesmo volume; a 4ª hora é o HUB. Cortados da lista: #283 e #567 (entram só se sobrar tempo num misto de sábado); #128 vai para um misto.
 
 ## Metas da semana
 
 - [x] `push` na pilha cheia lança, com teste, e saber dizer por que é unchecked (15/dez)
 - [x] `DynamicArray<T>` genérico com crescimento, sem cast no código de quem usa (16/dez)
-- [ ] Um método genérico com tipo limitado (`<T extends Comparable<T>>`) e um `copy` com wildcard
+- [ ] Um método genérico com tipo limitado (`<T extends Comparable<T>>`, feito em 17/dez) e um `copy` com wildcard
 - [ ] `InMemoryRepository<T, ID>` (passou para a prática de seg 21/dez)
 - [ ] #209, #121, #424, #125 e #167 registrados no `TRACKER.md`
 
@@ -40,21 +40,24 @@ Começou às 05:38, adiantado: horas 1 e 2 terminaram 40 e 13 min antes.
 
 ### qui 17/dez
 
-- [ ] Aprender + praticar (2h): Generics: métodos e tipos limitados
-- [ ] Algoritmos (1h): #424
+- [x] Aprender + praticar (1h): Generics: métodos e tipos limitados. `GenericUtils.max` verde
+- [ ] Algoritmos (1h): #424 (não fechou; segue em 18/dez)
 - [ ] Projeto (1h)
+- [ ] HUB (1h)
 
 ### sex 18/dez
 
-- [ ] Aprender + praticar (2h): Wildcards: `? extends` e `? super` (PECS)
-- [ ] Algoritmos (1h): #125 (two pointers); D+3 do #209
+- [ ] Aprender + praticar (1h): Wildcards: `? extends` e `? super` (PECS)
+- [ ] Algoritmos (1h): #424 pendente; #125 (two pointers); D+3 do #209
 - [ ] Projeto (1h)
+- [ ] HUB (1h)
 
 ### sáb 19/dez
 
-- [ ] Aprender + praticar (2h): Type erasure e seus limites
+- [ ] Aprender + praticar (1h): Type erasure e seus limites
 - [ ] Algoritmos (1h): #167 e revisões (#3 D+10, #121 D+3)
 - [ ] Carreira (1h)
+- [ ] HUB (1h)
 
 ## Próxima semana (recuperação, parte 2)
 

@@ -8,7 +8,7 @@ A study repo, not a product. It holds the hand-written exercises of a learning p
 
 ## Schedule
 
-- **Intensive, Nov 23, 2026 → Feb 27, 2027:** 4h every day: learn, practice, algorithms, project (career on Saturdays), 1h each. The day plan covers the 4 hours.
+- **Intensive, Nov 23, 2026 → Feb 27, 2027:** 4h every day, 1h each: learn + practice (the same volume that used to take 2h), algorithms, project (career on Saturdays), HUB. Changed by Breno on Dec 17, 2026. The day plan budgets the two study hours and gives the project and HUB hours one line each.
 - **From Feb 28, 2027:** 1h of study + 1h of project, Sunday to Friday. Saturday is free.
 - Monday has no new theory (exception: Nov 23, 2026). A missed day doesn't double the next one, and sleep never pays for a block.
 - When Breno starts, resumes or stops a session, use the `sessao` skill (`.claude/skills/sessao/`): it has the 4h and 2h modes, the time boxes and the wrap-up.

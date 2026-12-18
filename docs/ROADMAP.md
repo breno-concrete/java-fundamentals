@@ -2,9 +2,9 @@
 
 **De onde estou até uma grande empresa** · 18/out/2026 → formatura em jul/2030
 
-- **Intensivo, 23/nov/2026 a 27/fev/2027:** 4h por dia, todos os dias (97 dias, 388h)
+- **Intensivo, 23/nov/2026 a 27/fev/2027:** 4h por dia, todos os dias (97 dias, 388h). Desde 17/dez: 1h de aprender + praticar, 1h de algoritmos, 1h de projeto (sábado: carreira) e 1h de HUB
 - **Depois, até 06/mai/2028:** 1h de estudo + 1h de projeto, de domingo a sexta
-- **Fora dessas horas:** faculdade, estágio e HUB
+- **Fora dessas horas:** faculdade e estágio (o HUB também, depois do intensivo)
 - **Semanas:** de domingo a sábado. As semanas 1 e 2 já foram
 - **Plano anterior:** `git show 036e8ee:docs/ROADMAP.md` (a versão ao vivo publicada ainda é a dele)
 
@@ -52,15 +52,16 @@ Intensivo, todo dia. A ordem é a prioridade: num dia ruim, corta de baixo para 
 
 | Hora | Bloco | Como |
 |--:|---|---|
-| 1 | **Aprender** | 10 min relembrando · 20 de explicação e porquê · 20 de exemplo resolvido · 10 de dúvidas |
-| 2 | **Praticar** | código à mão, teste primeiro, ajuda quando travar |
-| 3 | **Algoritmos** | 15 min de padrão em outro exemplo · 30 sozinho · 15 de solução e revisão |
-| 4 | **Projeto ou carreira** | domingo a sexta, projeto no repo dele · sábado, candidaturas, CV, LinkedIn, contatos |
+| 1 | **Aprender + praticar** | 5 min relembrando · 10 de explicação e porquê · 10 de exemplo resolvido · 30 de código à mão, teste primeiro · 5 de dúvidas |
+| 2 | **Algoritmos** | 15 min de padrão em outro exemplo · 30 sozinho · 15 de solução e revisão |
+| 3 | **Projeto ou carreira** | 10 min de fechamento · 50: domingo a sexta, projeto no repo dele · sábado, candidaturas, CV, LinkedIn, contatos |
+| 4 | **HUB** | no repo dele |
 
-- **Segunda:** sem teoria nova, as 2 primeiras horas são prática.
-- **Sábado:** as 2 primeiras horas juntam a semana num programa.
+- **Mudança de 17/dez (decidida pelo Breno):** aprender e praticar já cabiam em ~1h, com o mesmo volume (16/dez: 20 + 47 min). O volume do dia não muda; a hora liberada vai para o HUB. As datas do roadmap não andam por causa disso.
+- **Segunda:** sem teoria nova, a 1ª hora é prática.
+- **Sábado:** a 1ª hora junta a semana num programa.
 - **Pausa:** 10 min entre as horas, que não precisam ser seguidas.
-- **Fim do dia:** flashcards e plano de amanhã, dentro da última hora.
+- **Fim do dia:** flashcards e plano de amanhã, nos 10 primeiros minutos da hora 3.
 
 ## Week by week
 
@@ -68,7 +69,7 @@ Intensivo, todo dia. A ordem é a prioridade: num dia ruim, corta de baixo para 
 
 Algoritmos: arrays e hashing
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | seg 23/nov | Referências: o que `a = b` copia (só nesta segunda há teoria nova) | #49 de novo, agora com `Map` |
 | ter 24/nov | `Comparable` e `Comparator` com desempate (idade, nome, `reversed`) | #36 |
@@ -81,7 +82,7 @@ Algoritmos: arrays e hashing
 
 Algoritmos: two pointers
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | dom 29/nov | Wildcards: `? extends` e `? super` (PECS) | #125 |
 | seg 30/nov | Praticar: um `copy` que só compila com o wildcard certo | revisões |
@@ -95,7 +96,7 @@ Algoritmos: two pointers
 
 Algoritmos: sliding window
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | dom 06/dez | Orientação a objetos: encapsulamento e interfaces | #121 |
 | seg 07/dez | Praticar: programar para a interface no repositório | revisões |
@@ -111,7 +112,7 @@ Decidido pelo Breno em 14/dez (férias, 4h por dia): fazer o que ficou para trá
 
 **Ajuste de 15/dez:** o dia 14 terminou em 15/dez. De 16 a 19/dez a tabela anda um dia (generics classes em 16, métodos em 17, wildcards em 18, erasure no sáb 19), e o `InMemoryRepository<T, ID>` vira a prática de seg 21/dez. De 20/dez em diante, igual.
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | seg 14/dez | Exceções checked e unchecked; testar caminhos de falha | #209 |
 | ter 15/dez | Generics: classes, `DynamicArray<T>` | #121 |
@@ -134,7 +135,7 @@ Decidido pelo Breno em 14/dez (férias, 4h por dia): fazer o que ficou para trá
 
 Algoritmos: stack
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | dom 13/dez | Desenhar exceções de domínio | #20 |
 | seg 14/dez | Praticar: testar caminhos de falha | revisões |
@@ -148,7 +149,7 @@ Algoritmos: stack
 
 Algoritmos: busca binária
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | dom 20/dez | Streams: map, filter, reduce | #704 |
 | seg 21/dez | Praticar: laços viram streams; testes e debugger | revisões |
@@ -162,7 +163,7 @@ Algoritmos: busca binária
 
 Algoritmos: busca binária
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | dom 27/dez | SQL: joins | #153 |
 | seg 28/dez | Praticar: joins no pgexercises | revisões |
@@ -176,7 +177,7 @@ Algoritmos: busca binária
 
 Algoritmos: lista ligada
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | dom 03/jan | Window functions | #206 |
 | seg 04/jan | Praticar: rankings em SQL | revisões |
@@ -190,7 +191,7 @@ Algoritmos: lista ligada
 
 Algoritmos: árvores
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | dom 10/jan | Transações e ACID | #226 |
 | seg 11/jan | Praticar: commit e rollback em duas sessões | revisões |
@@ -204,7 +205,7 @@ Algoritmos: árvores
 
 Algoritmos: árvores de busca
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | dom 17/jan | HTTP por dentro | #102 |
 | seg 18/jan | Praticar: um pedido HTTP feito à mão | revisões |
@@ -218,7 +219,7 @@ Algoritmos: árvores de busca
 
 Algoritmos: heap
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | dom 24/jan | `@Transactional` e self-invocation | #1448 |
 | seg 25/jan | Praticar: reproduzir e corrigir o self-invocation | revisões |
@@ -232,7 +233,7 @@ Algoritmos: heap
 
 Algoritmos: backtracking
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | dom 31/jan | Linux: processos, portas, logs | #78 |
 | seg 01/fev | Praticar: investigar um app quebrado no WSL | revisões |
@@ -246,7 +247,7 @@ Algoritmos: backtracking
 
 Algoritmos: grafos
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | dom 07/fev | AWS: IAM e alerta de custo | #208 |
 | seg 08/fev | Praticar: permissões mínimas | revisões |
@@ -260,7 +261,7 @@ Algoritmos: grafos
 
 Algoritmos: grafos e programação dinâmica
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | dom 14/fev | LLM: tokens, contexto, temperatura | #207 |
 | seg 15/fev | Praticar: chamar um modelo em Java | revisões |
@@ -274,7 +275,7 @@ Algoritmos: grafos e programação dinâmica
 
 Algoritmos: misto
 
-| Dia | Aprender + praticar (2h) | Algoritmos (1h) |
+| Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | dom 21/fev | Tool calling | #53 |
 | seg 22/fev | Praticar: um loop de ferramenta à mão | revisões |
@@ -371,9 +372,9 @@ As semanas "Consolidar" existem porque o que se aprende rápido se esquece rápi
 3. **Sem prova como trava.** Lacuna vira exercício na segunda seguinte. Não move as datas.
 4. **Dia perdido não dobra o seguinte.** O essencial vai para o sábado. Se não couber, corta o "Construir", nunca o conceito.
 5. **FOMO.** Assunto novo vai para o parking lot. O roadmap só muda no fim de uma etapa ou se as horas mudarem.
-6. **HUB.** Fora das horas deste plano, acompanhado no repo dele.
+6. **HUB.** No intensivo, é a hora 4 do dia (desde 17/dez); depois, fica fora das horas deste plano. Acompanhado no repo dele.
 7. **Front-end.** Se o estágio pedir React, usa a hora de projeto.
-8. **Prova da UnB.** Na semana de prova ficam as horas 1 e 2. A prova vem primeiro.
+8. **Prova da UnB.** Na semana de prova fica a hora 1 (aprender + praticar). A prova vem primeiro.
 9. **Sono não paga bloco.** O que não coube até a hora de dormir é cortado.
 
 ## The goal
