@@ -54,6 +54,8 @@ Começou às 05:38, adiantado: horas 1 e 2 terminaram 40 e 13 min antes.
 
 ### sáb 19/dez
 
+Não houve (nem dom 20 e seg 21/dez). Erasure vai para os feriados (24 e 25/dez); o `InMemoryRepository<T, ID>` sai. Ver `docs/days/2026-12-22.md`.
+
 - [ ] Aprender + praticar (1h): Type erasure e seus limites
 - [ ] Algoritmos (1h): #125, #167 e revisões (#3 D+10, #121 D+3)
 - [ ] Carreira (1h)

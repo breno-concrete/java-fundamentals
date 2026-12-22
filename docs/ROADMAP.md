@@ -112,6 +112,8 @@ Decidido pelo Breno em 14/dez (férias, 4h por dia): fazer o que ficou para trá
 
 **Ajuste de 15/dez:** o dia 14 terminou em 15/dez. De 16 a 19/dez a tabela anda um dia (generics classes em 16, métodos em 17, wildcards em 18, erasure no sáb 19), e o `InMemoryRepository<T, ID>` vira a prática de seg 21/dez. De 20/dez em diante, igual.
 
+**Ajuste de 22/dez:** de 19 a 21/dez não houve estudo. Um dia perdido não dobra o seguinte: ter 22/dez segue a tabela (records), com imutabilidade e cópia defensiva como pré-requisito curto; erasure vai para os feriados (24 e 25/dez); o `InMemoryRepository<T, ID>` e a prática de seg 21/dez saem (house rule 4). Algoritmos: two pointers e #125 em 22/dez, antes do #15. Estimativa, se a recuperação fechar em 29/dez: a linha recomeça em qua 30/dez com `Optional` e a etapa Java termina **dom 10/jan/27** (12 dias da tabela, 10 de estudo, com 31/dez e 01/jan de feriado). Se a recuperação andar os 3 dias, ~qua 13/jan. A data oficial se decide no fechamento da etapa Java, junto com as segundas que caírem com teoria nova (ex.: 04/jan).
+
 | Dia | Aprender + praticar (1h) | Algoritmos (1h) |
 |---|---|---|
 | seg 14/dez | Exceções checked e unchecked; testar caminhos de falha | #209 |
