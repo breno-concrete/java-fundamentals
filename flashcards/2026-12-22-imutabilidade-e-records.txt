@@ -1,0 +1,10 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#guid column:1
+#deck column:2
+#tags column:5
+w07-final-referencia-01	JAVA::Classes	Um campo <code>final</code> do tipo <code>List</code> torna a classe imutável?	Não. <code>final</code> só impede o campo de apontar para outra lista; a lista em si continua mudando, e quem tem outra referência para ela a muda.	semana07 imutabilidade
+w07-copia-defensiva-01	JAVA::Classes	O que é cópia defensiva (<i>defensive copy</i>) e quais são os dois lugares onde se faz?	Copiar o objeto mutável que <b>entra</b> (no construtor) e não devolver o que <b>sai</b> (devolver cópia ou lista não modificável). Assim ninguém de fora muda o estado.	semana07 imutabilidade
+w07-record-01	JAVA::Classes	O que um <code>record</code> gera sozinho?	Campos <code>private final</code>, construtor, acessores sem <code>get</code> (<code>x()</code>), <code>equals</code>, <code>hashCode</code> e <code>toString</code> comparando os valores.	semana07 records
+w07-construtor-compacto-01	JAVA::Classes	Em um <code>record</code>, para que serve o construtor compacto (<code>public Nome { ... }</code>)?	Valida e ajusta os parâmetros antes de o record atribuir os campos (ex.: <code>list = List.copyOf(list)</code>). Não se escreve <code>this.campo = ...</code>.	semana07 records imutabilidade
