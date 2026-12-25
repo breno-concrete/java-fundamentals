@@ -1,0 +1,10 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#guid column:1
+#deck column:2
+#tags column:5
+w07-encapsulamento-01	JAVA::OO	O que é encapsulamento e por que um <code>setter</code> que aceita qualquer valor o quebra?	Esconder o estado (<code>private</code>) e expor comportamento que guarda as regras. Um <code>setter</code> sem validação traz de volta o estado inválido.	semana07 encapsulamento
+w07-programar-interface-01	JAVA::OO	O que é programar para a interface (<i>program to the interface</i>)?	Declarar variáveis, parâmetros e retornos com a interface (<code>List</code>) e escrever a classe concreta (<code>ArrayList</code>) só no <code>new</code>. Trocar a implementação muda uma linha.	semana07 interfaces
+w07-uma-informacao-01	JAVA::OO	Por que não guardar um total num campo se ele já pode ser calculado da lista?	Duas cópias da mesma informação podem discordar (um método novo esquece de atualizar uma). Com uma fonte só, o valor é calculado e não há como discordar.	semana07 encapsulamento
+w07-two-pointers-01	DSA::ARRAYS	O que é a técnica de dois ponteiros (<i>two pointers</i>) com os índices nas pontas?	Dois índices, um em cada ponta, que andam um em direção ao outro até se cruzar. Cada passo resolve duas posições: uma passada, O(n) tempo e O(1) espaço.	semana07 two-pointers

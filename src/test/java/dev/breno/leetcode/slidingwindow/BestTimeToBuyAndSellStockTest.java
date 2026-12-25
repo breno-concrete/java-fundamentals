@@ -24,4 +24,12 @@ class BestTimeToBuyAndSellStockTest {
         assertEquals(0, stock.maxProfit(prices));
     }
 
+    @Test
+    void test3() {
+        int[] prices = new int[]{3, 8, 1, 4};
+
+
+        assertEquals(5, stock.maxProfit(prices));
+    }
+
 }

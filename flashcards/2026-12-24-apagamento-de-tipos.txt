@@ -1,0 +1,12 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#guid column:1
+#deck column:2
+#tags column:5
+w07-erasure-array-01	JAVA::Generics	Por que <code>new T[10]</code> não compila, se <code>new Object[10]</code> compila?	Um array lembra o tipo dos elementos em tempo de execução (<i>runtime</i>). O <code>T</code> foi apagado e não existe lá, então o Java proíbe criar <code>T[]</code>.	semana07 apagamento
+w07-erasure-instanceof-01	JAVA::Generics	Por que <code>x instanceof List&lt;String&gt;</code> não compila, e o que compila no lugar?	Em execução um <code>List&lt;String&gt;</code> é só um <code>List</code>: o <code>String</code> foi apagado e a JVM não consegue checar. Compila <code>x instanceof List&lt;?&gt;</code> (lista de qualquer tipo).	semana07 apagamento
+w07-erasure-overload-01	JAVA::Generics	Por que <code>print(List&lt;String&gt;)</code> e <code>print(List&lt;Integer&gt;)</code> na mesma classe não compilam?	Depois do apagamento os dois viram <code>print(List)</code>: mesmo nome e mesmo parâmetro (<i>name clash</i>). <code>List</code> e <code>Set</code> não conflitam, porque apagam para tipos diferentes.	semana07 apagamento sobrecarga
+w07-array-vs-generico-01	JAVA::Generics	Qual a diferença entre arrays e genéricos na checagem de tipo em tempo de execução?	O array lembra o tipo: guardar o tipo errado lança <code>ArrayStoreException</code>. O genérico esquece (apagamento): <code>Box&lt;String&gt;</code> e <code>Box&lt;Integer&gt;</code> são a mesma classe.	semana07 apagamento
+w07-list-remove-01	JAVA::Collection	Em <code>List&lt;Integer&gt;</code>, o que fazem <code>remove(1)</code> e <code>remove(Integer.valueOf(1))</code>?	<code>remove(1)</code> chama <code>remove(int)</code> e tira o <b>índice</b> 1. Com <code>Integer.valueOf(1)</code> chama <code>remove(Object)</code> e tira o <b>valor</b> 1. Um <code>char</code> também vira índice.	semana07 sobrecarga
+w07-janela-sem-repetidos-01	DSA::ARRAYS	Janela deslizante sem repetidos (com <code>Set</code>): o que fazer quando o caractere que entra já está na janela?	Encolher pela esquerda (<code>remove</code> o de <code>left</code> e <code>left++</code>) <b>enquanto</b> o repetido continuar na janela. Depois adicionar o novo e registrar <code>right - left + 1</code>.	semana07 sliding-window
