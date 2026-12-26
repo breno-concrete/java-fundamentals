@@ -1,0 +1,11 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#guid column:1
+#deck column:2
+#tags column:5
+w07-cast-array-01	JAVA::Generics	<code>Object[] a = new Object[1]; String[] s = (String[]) a;</code> Compila? Roda?	Compila, mas lança <code>ClassCastException</code>: o array nasceu <code>Object[]</code> e o cast não converte nada.	semana07 apagamento arrays
+w07-erasure-cast-01	JAVA::Generics	Um método genérico devolve <code>(T[]) new Object[n]</code>. Onde estoura o <code>ClassCastException</code>, e por quê?	No chamador que espera, por exemplo, <code>String[]</code>. Dentro do método o <code>T</code> foi apagado para <code>Object</code>, então nada é checado.	semana07 apagamento arrays
+w07-intervalos-01	DSA::ARRAYS	Quando dois intervalos de tempo <b>não</b> se sobrepõem (encostar não conta)?	Quando um termina antes ou exatamente quando o outro começa. Sobrepõem = nenhum dos dois casos.	semana07 intervalos
+w07-ponteiros-pulam-01	DSA::ARRAYS	Em dois ponteiros que pulam caracteres, qual é o limite do <code>while</code> interno?	O outro ponteiro: <code>while (start &lt; end &amp;&amp; deve pular)</code>. Assim o índice nunca sai da string.	semana07 two-pointers
+w07-espaco-string-01	DSA::ARRAYS	Por que <code>s = s.toLowerCase()</code> quebra uma solução com espaço O(1)?	Cria uma string nova de tamanho n: espaço O(n). Converta um <code>char</code> por vez com <code>Character.toLowerCase</code>.	semana07 complexidade

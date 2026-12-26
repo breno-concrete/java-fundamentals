@@ -32,4 +32,9 @@ class MinimumSizeSubarraySumTest {
         assertEquals(0, subarraySum.minSubArrayLen(target, array));
     }
 
+    @Test
+    void returnsOneWhenOneItemIsBiggerThanTarget() {
+        assertEquals(1, subarraySum.minSubArrayLen(4, new int[]{5}));
+    }
+
 }

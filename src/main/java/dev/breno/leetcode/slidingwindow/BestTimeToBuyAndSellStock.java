@@ -2,18 +2,20 @@ package dev.breno.leetcode.slidingwindow;
 //https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
 public class BestTimeToBuyAndSellStock {
     public int maxProfit(int[] prices) {
-        int bestProfit = 0;
+        int best = 0;
         int left = 0;
 
-        for (int right = 0; right < prices.length; right++){
+        for(int right = 0; right < prices.length; right++) {
 
-
-            while (prices[left] > prices[right]) {
+            while (prices[left] > prices[right]){
                 left++;
             }
-            bestProfit = Math.max(bestProfit, prices[right] - prices[left]);
+
+            best = Math.max(best, prices[right] - prices[left]);
+
         }
-        return bestProfit;
+
+        return best;
     }
 
 }

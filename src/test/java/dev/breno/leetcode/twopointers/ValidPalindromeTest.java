@@ -23,4 +23,9 @@ class ValidPalindromeTest {
         assertTrue(vPalindrome.valid(" "));
     }
 
+    @Test
+    void onlyPunctuation() {
+        assertTrue(vPalindrome.valid(".,"));
+    }
+
 }

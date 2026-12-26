@@ -2,23 +2,30 @@ package dev.breno.leetcode.twopointers;
 
 public class ValidPalindrome {
     public boolean valid(String s){
+        int start = 0;
+        int end = s.length() - 1;
 
 
-        s = s.toLowerCase();
-        s = s.replaceAll("[^a-z0-9]", "");
 
-        int left = 0;
-        int right = s.length() - 1;
+        while (start < end) {
 
-        while (left < right){
-            if(s.charAt(left) != s.charAt(right)){
-                return false;
+            while(start < end && !Character.isLetterOrDigit(s.charAt(start))){
+                start++;
+
             }
 
-            left++;
-            right--;
-        }
-        return true;
+            while(end > start && !Character.isLetterOrDigit(s.charAt(end))){
+                end--;
+            }
 
+            if(Character.toLowerCase((s.charAt(start))) != Character.toLowerCase((s.charAt(end)))){
+               return false;
+            }
+
+            start++;
+            end--;
+        }
+
+        return true;
     }
 }
