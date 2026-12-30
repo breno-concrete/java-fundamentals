@@ -16,7 +16,7 @@ class ProductOfArrayExceptSelfTest {
     }
 
     @Test
-    void test1(){
+    void test2(){
         int[] nums = {-1, 1, 0, -3, 3};
         assertArrayEquals(new int[]{0,0,9,0,0}, product.productExceptSelf(nums));
     }

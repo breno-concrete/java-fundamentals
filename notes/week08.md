@@ -1,0 +1,18 @@
+# Semana 8
+
+## O que estudei
+- 27/dez: enum com campos, construtor e método (`ShippingType`); #238 em O(n²)
+- 29/dez: exceções de domínio, checked vs unchecked; `Shipment` com duas regras; limite de peso como campo do enum; #238 em O(n) (prefixo e sufixo)
+
+## Perguntas que sei explicar
+- Por que criar uma exceção de domínio em vez de usar `IllegalStateException`?
+- Quando uma exceção checked vale o custo?
+- Por que um campo no enum é melhor que um `switch`?
+
+## Errei na página em branco
+- (#238, 29/dez) 2º laço multiplicando só o vizinho da direita, sem acumulador
+- (`Shipment`, 29/dez) testes de peso com 51 para todos os tipos: passariam com o limite errado; corrigido para 11, 31 e 51
+- (`Shipment`, 29/dez) `switch` por tipo para o limite, de novo (mesma correção de 27/dez)
+- (29/dez) peso negativo ainda é aceito no `Shipment`
+
+## Dúvidas para levar ao tutor (IA)

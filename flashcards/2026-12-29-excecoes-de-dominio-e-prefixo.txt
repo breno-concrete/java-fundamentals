@@ -1,0 +1,11 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#guid column:1
+#deck column:2
+w08-excecao-dominio-01	JAVA::Exceções	O que é uma exceção de domínio e o que ela ganha sobre <code>IllegalStateException</code>?	Uma classe com o nome da regra de negócio: quem chama captura só aquele caso e pode receber dados (ex.: quanto falta).	semana08 excecoes
+w08-checked-vale-01	JAVA::Exceções	Quando o custo de uma exceção checked compensa?	Quando a falha acontece mesmo com o código certo <b>e</b> quem chama consegue fazer algo útil.	semana08 excecoes
+w08-nosuch-unsupported-01	JAVA::Exceções	<code>NoSuchElementException</code> vs <code>UnsupportedOperationException</code>?	<code>NoSuchElement</code>: pediu um elemento que não existe. <code>Unsupported</code>: este objeto nunca faz essa operação.	semana08 excecoes
+w08-enum-campo-01	JAVA::Classes	Por que guardar o dado num campo do <code>enum</code> em vez de um <code>switch</code> nas constantes?	O construtor obriga cada constante nova a informar o dado; no <code>switch</code> ela pode ficar sem regra sem ninguém notar.	semana08 enums
+w08-prefixo-01	DSA::ARRAYS	O que é o padrão de prefixo e sufixo (<i>prefix/suffix</i>)?	Acumular o que está à esquerda numa passada e à direita na outra; cada posição combina os dois sem recalcular.	semana08 prefixo
+w08-prefixo-02	DSA::ARRAYS	Prefixo e sufixo com produto e um array só: o esqueleto das duas passadas?	Ida: <code>res[i] = res[i-1] * nums[i-1]</code>. Volta: <code>right *= nums[i+1]; res[i] *= right</code>. Começam em 1.	semana08 prefixo
