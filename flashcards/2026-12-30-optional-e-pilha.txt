@@ -1,0 +1,12 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#guid column:1
+#deck column:2
+w08-optional-01	JAVA::Lambda	O que é <code>Optional</code> e que problema ele resolve no retorno de um método?	Uma caixa com um valor ou nada: a assinatura avisa que pode não haver resultado, em vez de devolver <code>null</code>.	semana08 optional
+w08-optional-02	JAVA::Lambda	Numa busca, quando devolver <code>Optional</code> e quando lançar exceção?	<code>Optional</code>: não achar é resposta normal. Exceção: quem chamou não consegue continuar sem o valor.	semana08 optional
+w08-optional-03	JAVA::Lambda	Num <code>Optional</code> vazio, o que fazem <code>map(f)</code> e depois <code>orElse(x)</code>?	<code>map</code> não roda <code>f</code> e continua vazio; <code>orElse</code> devolve <code>x</code>.	semana08 optional
+w08-optional-04	JAVA::Lambda	Por que não usar <code>Optional</code> como parâmetro ou campo?	Parâmetro: obriga a embrulhar e ainda aceita <code>null</code>. Campo: objeto a mais e não é <code>Serializable</code>.	semana08 optional
+w08-pilha-01	DSA::Stack and Queue	O que é uma pilha (<i>stack</i>) e quando pensar nela?	Último a entrar, primeiro a sair. Quando o próximo que você precisa é o mais recente ainda não resolvido (desfazer, voltar).	semana08 pilha
+w08-pilha-02	DSA::Stack and Queue	Pilha com <code>ArrayDeque</code>: o que fazem <code>push</code>, <code>peek</code> e <code>pop</code>, e o que acontece se estiver vazia?	<code>push</code> põe no topo, <code>peek</code> olha (vazia: <code>null</code>), <code>pop</code> tira (vazia: <code>NoSuchElementException</code>).	semana08 pilha
+w08-pilha-03	DSA::Stack and Queue	Como saber o mínimo de uma pilha em O(1), mesmo depois de <code>pop</code>?	Uma segunda pilha guarda o mínimo de cada nível: <code>push</code> e <code>pop</code> mexem nas duas juntas.	semana08 pilha
