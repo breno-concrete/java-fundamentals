@@ -1,0 +1,11 @@
+#separator:tab
+#html:true
+#notetype:Basic
+#guid column:1
+#deck column:2
+w08-arquivos-01	JAVA::Exceções	Por que um arquivo aberto precisa ser fechado?	O SO empresta um <i>file handle</i>, e há um limite por processo. Sem fechar, vaza: <code>Too many open files</code>.	semana08 arquivos
+w08-arquivos-02	JAVA::Exceções	O que o <code>try-with-resources</code> fecha, quando, e o que o recurso precisa implementar?	O que é declarado em <code>try (...)</code>, ao sair por <code>return</code> ou exceção. Precisa ser <code>AutoCloseable</code>.	semana08 arquivos
+w08-arquivos-03	JAVA::Exceções	Dois recursos no mesmo <code>try (...)</code> e o bloco lança: qual a ordem até o <code>catch</code>?	Fecham na ordem inversa da abertura e só <b>depois</b> roda o <code>catch</code>.	semana08 arquivos
+w08-arquivos-04	JAVA::Exceções	Por que <code>try-with-resources</code> é melhor que <code>close()</code> no <code>finally</code>?	Não dá para esquecer, e se o <code>close()</code> também falhar, o erro original não se perde (o outro fica <i>suppressed</i>).	semana08 arquivos
+w08-equals-01	Testes de Software	Por que <code>assertEquals</code> falha com dois objetos de mesmos dados?	Sem sobrescrever <code>equals</code>, compara referência. Compare os campos ou implemente <code>equals</code>.	semana08 testes
+w08-pilha-04	DSA::Stack and Queue	Num <code>ArrayDeque</code> usado como pilha, o que acontece ao misturar <code>add</code> e <code>pop</code>?	Vira fila: <code>add</code> põe no fim, <code>pop</code> tira da frente. Pilha usa <code>push</code> e <code>pop</code>.	semana08 pilha

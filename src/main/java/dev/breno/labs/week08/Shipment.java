@@ -7,6 +7,14 @@ public class Shipment {
     private ShipmentStatus shipmentStatus;
 
 
+    public int getWeight() {
+        return weight;
+    }
+
+    public ShippingType getShippingType() {
+        return shippingType;
+    }
+
     public Shipment(ShippingType shippingType, int weight){
         this.shippingType = shippingType;
 
@@ -26,5 +34,7 @@ public class Shipment {
         }
         throw new IllegalStateException("Shipment can't be dispatched twice");
     }
+
+
 
 }
